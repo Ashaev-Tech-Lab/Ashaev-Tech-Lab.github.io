@@ -259,35 +259,6 @@ export default function App() {
               </button>
             ))}
           </div>
-          {/* Download CV */}
-          <a
-            href="/Ilya_Ashaev_CV.pdf"
-            download="Ilya_Ashaev_CV.pdf"
-            className="desktop-nav"
-            style={{
-              display: "flex",
-              fontFamily: font.body,
-              fontSize: "0.72rem",
-              fontWeight: 500,
-              letterSpacing: "0.12em",
-              textTransform: "uppercase",
-              color: C.muted,
-              textDecoration: "none",
-              borderBottom: `1px solid ${C.faint}`,
-              paddingBottom: 2,
-              transition: "color 0.2s, border-color 0.2s",
-            }}
-            onMouseEnter={(e) => {
-              (e.currentTarget as HTMLAnchorElement).style.color = C.text;
-              (e.currentTarget as HTMLAnchorElement).style.borderColor = C.text;
-            }}
-            onMouseLeave={(e) => {
-              (e.currentTarget as HTMLAnchorElement).style.color = C.muted;
-              (e.currentTarget as HTMLAnchorElement).style.borderColor = C.faint;
-            }}
-          >
-            ↓ CV
-          </a>
           {/* Hamburger */}
           <button
             className="hamburger"
@@ -344,21 +315,6 @@ export default function App() {
                 {link}
               </button>
             ))}
-            <a
-              href="/Ilya_Ashaev_CV.pdf"
-              download="Ilya_Ashaev_CV.pdf"
-              style={{
-                fontFamily: font.body,
-                fontSize: "0.72rem",
-                fontWeight: 500,
-                letterSpacing: "0.12em",
-                textTransform: "uppercase",
-                color: C.muted,
-                textDecoration: "none",
-              }}
-            >
-              ↓ Download CV
-            </a>
           </div>
         )}
       </nav>
@@ -1044,15 +1000,6 @@ export default function App() {
               </p>
             </a>
           </div>
-          {/* CV Download */}
-          <a
-            href="/Ilya_Ashaev_CV.pdf"
-            download="Ilya_Ashaev_CV.pdf"
-            className="dl-btn"
-          >
-            <span>↓</span>
-            <span>Download CV</span>
-          </a>
         </div>
       </section>
       {/* ── FOOTER ── */}
