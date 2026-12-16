@@ -55,7 +55,7 @@ const SKILLS = [
 ];
 const STATS = [
   { value: "5+", label: "Years of Experience" },
-  { value: "Armenia", label: "Contract Organization" },
+  { value: "B2B", label: "Direct Contracts" },
   { value: "Remote", label: "Worldwide" },
 ];
 /* ─────────────────────────── STYLES ─────────────────────────── */
@@ -515,8 +515,8 @@ export default function App() {
                   <span style={{ color: C.text, fontWeight: 600 }}>
                     Open to contracts.
                   </span>{" "}
-                  Available for hire directly or through an Armenia-registered
-                  organization — simplifying international contracts and payments.
+                  Available for hire directly — open to international
+                  contracts and remote collaboration.
                 </p>
               </div>
               {/* Stats */}
@@ -986,7 +986,7 @@ export default function App() {
                   color: C.text,
                 }}
               >
-                Armenia — Remote worldwide
+                Remote worldwide
               </p>
             </div>
             {/* Languages */}
